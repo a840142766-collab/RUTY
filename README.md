@@ -132,3 +132,7 @@ Estas funciones representan el alcance inicial del prototipo y podrán ajustarse
 Esta propuesta busca aprovechar el desarrollo de aplicaciones móviles y la inteligencia artificial para atender una problemática presente en muchos entornos urbanos: las dificultades de accesibilidad y la falta de información clara sobre los espacios públicos.
 
 Mediante la participación ciudadana y el análisis de información con Google Gemini, se pretende desarrollar una herramienta que facilite la identificación de barreras y contribuya a generar comunidades más accesibles e inclusivas.
+
+
+
+https://drive.google.com/file/d/1oCzPIErvP8sYKZKvToy4trrvOKhJCgQe/view?usp=drivesdk
